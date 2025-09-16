@@ -1,0 +1,3 @@
+SigninLogs
+| summarize cnt = count() by UserPrincipalName, Country
+| where cnt > 3
